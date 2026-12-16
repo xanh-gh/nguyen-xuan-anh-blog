@@ -1,0 +1,6 @@
+dist/
+__pycache__/
+*.pyc
+~$*.docx
+docx_inbox/
+tai_lieu_khac_pdf_doc/
